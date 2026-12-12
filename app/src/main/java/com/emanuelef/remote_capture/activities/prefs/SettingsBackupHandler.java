@@ -71,7 +71,7 @@ import java.util.concurrent.Executors;
 
 public class SettingsBackupHandler {
     private static final String TAG = "SettingsBackupHandler";
-    private static final String EXPORT_FILE_NAME = "PCAPdroid_settings.json";
+    private static final String EXPORT_FILE_NAME = "SentrixaCapture_settings.json";
     private static final int PERSIST_MODE = Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION;
 
     private final Fragment mFragment;

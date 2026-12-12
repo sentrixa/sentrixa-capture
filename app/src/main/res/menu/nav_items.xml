@@ -38,6 +38,7 @@
             android:icon="@drawable/ic_book" />
         <item
             android:id="@+id/action_donate"
+            android:visible="false"
             android:title="@string/donate"
             android:icon="@drawable/ic_money" />
         <item
@@ -46,6 +47,7 @@
             android:icon="@drawable/ic_share" />
         <item
             android:id="@+id/action_open_telegram"
+            android:visible="false"
             android:title="@string/open_telegram_group"
             android:icon="@drawable/ic_telegram" />
         <item

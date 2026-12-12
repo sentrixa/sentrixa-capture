@@ -130,9 +130,9 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
     private static final int TOTAL_COUNT = 2;
 
     public static final String TELEGRAM_GROUP_NAME = "PCAPdroid";
-    public static final String GITHUB_PROJECT_URL = "https://github.com/emanuele-f/PCAPdroid";
+    public static final String GITHUB_PROJECT_URL = "https://github.com/sentrixa/sentrixa-capture";
     public static final String DOCS_URL = "https://emanuele-f.github.io/PCAPdroid";
-    public static final String PRIVACY_POLICY_URL = DOCS_URL + "/privacy";
+    public static final String PRIVACY_POLICY_URL = "https://repo.sentrixa.co.uk/capture/privacy.html";
     public static final String DONATE_URL = "https://emanuele-f.github.io/PCAPdroid/donate";
     public static final String TLS_DECRYPTION_DOCS_URL = DOCS_URL + "/tls_decryption";
     public static final String PAID_FEATURES_URL = DOCS_URL + "/paid_features";
@@ -158,7 +158,7 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.main_activity);
-        setTitle("PCAPdroid");
+        setTitle("Sentrixa Capture");
         mPrefs = PreferenceManager.getDefaultSharedPreferences(this);
 
         int appver = Prefs.getAppVersion(mPrefs);
@@ -640,7 +640,7 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         } else if (id == R.id.action_share_app) {
             String description = getString(R.string.about_text);
             String getApp = getString(R.string.get_app);
-            String url = "https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture";
+            String url = "https://repo.sentrixa.co.uk/capture/";
 
             Intent intent = new Intent(android.content.Intent.ACTION_SEND);
             intent.setType("text/plain");

@@ -173,7 +173,7 @@ public class Utils {
     static final String TAG = "Utils";
     public static final String INTERACT_ACROSS_USERS = "android.permission.INTERACT_ACROSS_USERS";
     public static final String PCAPDROID_WEBSITE = "https://pcapdroid.org";
-    private static final String DOWNLOADS_FOLDER = "PCAPdroid";
+    private static final String DOWNLOADS_FOLDER = "SentrixaCapture";
     private static final String EXTERNAL_STORAGE_AUTHORITY = "com.android.externalstorage.documents";
     public static final int PER_USER_RANGE = 100000;
     public static final int UID_UNKNOWN = -1;
