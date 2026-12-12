@@ -5,7 +5,7 @@ android {
 
     defaultConfig {
         applicationId "uk.co.sentrixa.capture"
-        minSdkVersion 23
+        minSdkVersion 24
         compileSdk 37
         targetSdk 37
         versionCode 1
