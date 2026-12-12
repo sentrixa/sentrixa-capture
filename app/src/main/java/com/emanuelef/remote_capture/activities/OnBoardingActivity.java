@@ -141,7 +141,7 @@ public class OnBoardingActivity extends AppIntro {
 
         addSlide(OnBoardingFragment.createInstance(getString(R.string.welcome_to_pcapdroid),
                 getText(R.string.app_intro_welcome_msg),
-                R.drawable.ic_logo, R.color.colorAccent, true));
+                R.drawable.ic_sentrixa_shield, R.color.colorAccent, true));
 
         addSlide(OnBoardingFragment.createInstance(getString(R.string.privacy_first),
                 Utils.getText(this, R.string.app_intro_privacy_msg,

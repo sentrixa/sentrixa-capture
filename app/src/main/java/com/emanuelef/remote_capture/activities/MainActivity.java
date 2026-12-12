@@ -361,13 +361,10 @@ public class MainActivity extends BaseActivity implements NavigationView.OnNavig
         new AlertDialog.Builder(this)
                 .setTitle(R.string.whats_new)
                 .setMessage(
-                        "- New Capture List view\n" +
-                        "- Implement app isolation (Firewall)\n" +
-                        "- Add ability to import/export settings\n" +
-                        "- Android 17 support\n" +
-                        "- Mitm addon v2.3 (mitmproxy 12.2.3)\n" +
-                        "- Translations: BN, FR, HI, JA, KO, MS, UR, VI\n" +
-                        "- Bug fixes and dependency updates\n"
+                        "- Sentrixa Capture 1.0: our build of PCAPdroid, based on version 2.0.5\n" +
+                        "- Works with Sentrixa Command for no-root packet capture\n" +
+                        "- All features included, no ads, no tracking\n" +
+                        "- Optional HTTPS decryption with the Sentrixa Capture Decrypt add-on\n"
                 )
                 .setNeutralButton(R.string.ok, (dialogInterface, i) -> {})
                 .show();

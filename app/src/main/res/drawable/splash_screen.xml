@@ -6,7 +6,7 @@
   <item android:drawable="@color/colorPrimaryDark" />
 
   <item
-      android:drawable="@drawable/ic_logo"
+      android:drawable="@drawable/ic_sentrixa_shield"
       android:gravity="center"
       tools:targetApi="m" />
 </layer-list>
