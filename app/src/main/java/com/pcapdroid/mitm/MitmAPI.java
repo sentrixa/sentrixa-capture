@@ -23,9 +23,9 @@ import java.io.Serializable;
 
 /* API to integrate MitmAddon */
 public class MitmAPI {
-    public static final String PACKAGE_NAME = "com.pcapdroid.mitm";
+    public static final String PACKAGE_NAME = "uk.co.sentrixa.capture.mitm";
 
-    public static final String MITM_SERVICE = PACKAGE_NAME + ".MitmService";
+    public static final String MITM_SERVICE = "com.pcapdroid.mitm.MitmService";
     public static final int MSG_ERROR = -1;
     public static final int MSG_START_MITM = 1;
     public static final int MSG_GET_CA_CERTIFICATE = 2;
