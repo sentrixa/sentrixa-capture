@@ -24,3 +24,5 @@ keystore
 
 # Python
 __pycache__
+key.properties
+*.jks

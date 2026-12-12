@@ -96,7 +96,7 @@
     <string name="proxy_host">پراکسی میزبان</string>
     <string name="proxy_port">پراکسی پورٹ</string>
     <string name="root_capture">بطور روٹ کیپچر کریں</string>
-    <string name="root_capture_summary">PCAPdroid کو دیگر VPN ایپس کے ساتھ چلنے کی اجازت دیتا ہے</string>
+    <string name="root_capture_summary">Sentrixa Capture کو دیگر VPN ایپس کے ساتھ چلنے کی اجازت دیتا ہے</string>
     <string name="donate">عطیہ دیں</string>
     <string name="app_log">لاگ</string>
     <string name="no_data">کوئی ڈیٹا نہیں</string>
@@ -127,16 +127,16 @@
     <string name="unknown_app_info">\"نامعلوم\" ان کنکشنز کو نشان زد کرتا ہے جن کی ایپ کا تعین نہیں کیا جا سکا</string>
     <string name="packets_dropped">پیکٹس ضائع ہوئے</string>
     <string name="capture_prefs">کیپچر</string>
-    <string name="dump_extensions">PCAPdroid ایکسٹینشنز</string>
+    <string name="dump_extensions">Sentrixa Capture ایکسٹینشنز</string>
     <string name="dump_extensions_summary">پیکٹ ڈمپ فارمیٹ کو اضافی میٹا ڈیٹا کے ساتھ توسیع دیں، جیسے وہ ایپ جس نے کوئی پیکٹ بھیجا/موصول کیا</string>
-    <string name="dump_extensions_how_to">Wireshark میں PCAPdroid ڈمپ ایکسٹینشنز کیسے دکھائیں</string>
+    <string name="dump_extensions_how_to">Wireshark میں Sentrixa Capture ڈمپ ایکسٹینشنز کیسے دکھائیں</string>
     <string name="pending_transaction">اس خصوصیت کو حاصل کرنے کے لیے براہ کرم اپنا لین دین مکمل کریں</string>
     <string name="ctrl_consent">ایک ایپ آپ کے آلے کی ٹریفک کیپچر کرنا چاہتی ہے۔\nاگر آپ کو یقین نہیں ہے تو اسے مسترد کریں</string>
     <string name="deny">مسترد کریں</string>
     <string name="allow">اجازت دیں</string>
-    <string name="ctrl_consent_title">PCAPdroid کنٹرول درخواست</string>
-    <string name="ctrl_consent_denied">PCAPdroid: کنٹرول درخواست مسترد کر دی گئی</string>
-    <string name="ctrl_consent_allowed">PCAPdroid: کنٹرول درخواست کی اجازت دے دی گئی</string>
+    <string name="ctrl_consent_title">Sentrixa Capture کنٹرول درخواست</string>
+    <string name="ctrl_consent_denied">Sentrixa Capture: کنٹرول درخواست مسترد کر دی گئی</string>
+    <string name="ctrl_consent_allowed">Sentrixa Capture: کنٹرول درخواست کی اجازت دے دی گئی</string>
     <string name="capture_interface">کیپچر انٹرفیس</string>
     <string name="internet">انٹرنیٹ</string>
     <string name="all_interfaces">تمام انٹرفیسز</string>
@@ -166,9 +166,9 @@
     <string name="once">ایک بار</string>
     <string name="forever">ہمیشہ کے لیے</string>
     <string name="control_permissions">کنٹرول اجازتیں</string>
-    <string name="control_permissions_summary">چیک کریں کہ کن ایپس کو PCAPdroid کیپچر کو کنٹرول کرنے کی اجازت ہے</string>
+    <string name="control_permissions_summary">چیک کریں کہ کن ایپس کو Sentrixa Capture کیپچر کو کنٹرول کرنے کی اجازت ہے</string>
     <string name="name_value">%1$s: %2$s</string>
-    <string name="no_permissions_set_info">کوئی اجازت طے نہیں کی گئی۔ اجازت کی درخواست دکھانے کے لیے PCAPdroid کو StartActivityForResult کے ذریعے طلب کریں</string>
+    <string name="no_permissions_set_info">کوئی اجازت طے نہیں کی گئی۔ اجازت کی درخواست دکھانے کے لیے Sentrixa Capture کو StartActivityForResult کے ذریعے طلب کریں</string>
     <string name="generate_api_key">API کلید بنائیں</string>
     <string name="show_api_key">API کلید دکھائیں</string>
     <string name="api_key">API کلید</string>
@@ -203,7 +203,7 @@
     <string name="update_now">اب تازہ کریں</string>
     <string name="status_updating">تازہ ہو رہا ہے…</string>
     <string name="malware_detection_learn_more">مالویئر پتہ لگانے کی خصوصیت کے بارے میں مزید جانیں</string>
-    <string name="private_dns_message_notice">پرائیویٹ DNS، PCAPdroid کو DNS ٹریفک کا معائنہ کرنے سے روکتا ہے۔ آپ اسے اینڈرائیڈ نیٹ ورک ترتیبات سے بند کر سکتے ہیں</string>
+    <string name="private_dns_message_notice">پرائیویٹ DNS، Sentrixa Capture کو DNS ٹریفک کا معائنہ کرنے سے روکتا ہے۔ آپ اسے اینڈرائیڈ نیٹ ورک ترتیبات سے بند کر سکتے ہیں</string>
     <string name="private_dns_hinders_detection">پرائیویٹ DNS پتہ لگانے میں رکاوٹ ڈالتا ہے</string>
     <string name="decryption_no_filter_warn">انٹرنیٹ سے اپنا کنکشن کھونے سے بچنے کے لیے TLS کو ڈکرپٹ کرتے وقت ایک ہدف ایپ منتخب کریں</string>
     <string name="block">بلاک کریں…</string>
@@ -258,18 +258,18 @@
     <string name="install_action">انسٹال کریں</string>
     <string name="export_action">ایکسپورٹ کریں</string>
     <string name="export_ellipsis">ایکسپورٹ کریں…</string>
-    <string name="install_the_mitm_addon">PCAPdroid <a href="%1$s">mitm ایڈآن</a> انسٹال کریں</string>
-    <string name="export_ca_certificate">PCAPdroid CA سرٹیفکیٹ ایکسپورٹ کریں، پھر اینڈرائیڈ کی \"Encryption &amp; Credentials\" ترتیبات کھولیں اور اسے بطور \"CA certificate\" انسٹال کرنے کا انتخاب کریں</string>
-    <string name="install_ca_certificate">PCAPdroid CA سرٹیفکیٹ انسٹال کریں، \"VPN and apps\" کا انتخاب کریں۔ اینڈرائیڈ آپ کی لاک اسکرین یا پاس ورڈ طلب کرے گا</string>
+    <string name="install_the_mitm_addon">Sentrixa Capture <a href="%1$s">mitm ایڈآن</a> انسٹال کریں</string>
+    <string name="export_ca_certificate">Sentrixa Capture CA سرٹیفکیٹ ایکسپورٹ کریں، پھر اینڈرائیڈ کی \"Encryption &amp; Credentials\" ترتیبات کھولیں اور اسے بطور \"CA certificate\" انسٹال کرنے کا انتخاب کریں</string>
+    <string name="install_ca_certificate">Sentrixa Capture CA سرٹیفکیٹ انسٹال کریں، \"VPN and apps\" کا انتخاب کریں۔ اینڈرائیڈ آپ کی لاک اسکرین یا پاس ورڈ طلب کرے گا</string>
     <string name="checking_the_certificate">سرٹیفکیٹ چیک ہو رہا ہے…</string>
-    <string name="ca_cert_export_failed">CA سرٹیفکیٹ ایکسپورٹ کرتے وقت ایک خرابی پیش آئی\n\nاگر آپ کا آلہ پس منظر کی سروسز کے عمل کو محدود کرنے کے لیے Autostart یا اسی طرح کا سافٹ ویئر لاگو کرتا ہے، تو <a href="%1$s">PCAPdroid کو وائٹ لسٹ</a> ضرور کریں</string>
+    <string name="ca_cert_export_failed">CA سرٹیفکیٹ ایکسپورٹ کرتے وقت ایک خرابی پیش آئی\n\nاگر آپ کا آلہ پس منظر کی سروسز کے عمل کو محدود کرنے کے لیے Autostart یا اسی طرح کا سافٹ ویئر لاگو کرتا ہے، تو <a href="%1$s">Sentrixa Capture کو وائٹ لسٹ</a> ضرور کریں</string>
     <string name="cert_exported_now_installed">سرٹیفکیٹ ایکسپورٹ ہو گیا، اب اسے اینڈرائیڈ ترتیبات سے انسٹال کریں</string>
     <string name="cert_installed_correctly">CA سرٹیفکیٹ انسٹال ہو گیا ہے</string>
     <string name="cert_reinstall_required">CA سرٹیفکیٹ انسٹال نہیں ہے، mitm سیٹ اپ وزرڈ چلائیں</string>
-    <string name="mitm_addon_bad_version">خراب PCAPdroid mitm ایڈآن ورژن۔ براہ کرم ورژن %1$s انسٹال کریں اور دوبارہ کوشش کریں</string>
+    <string name="mitm_addon_bad_version">خراب Sentrixa Capture mitm ایڈآن ورژن۔ براہ کرم ورژن %1$s انسٹال کریں اور دوبارہ کوشش کریں</string>
     <string name="update_available">تازہ کاری دستیاب ہے</string>
     <string name="mitm_addon_update_available">ایک نئی mitm ایڈآن تازہ کاری دستیاب ہے۔ تازہ ترین بگ فکسز حاصل کرنے کے لیے تازہ کریں</string>
-    <string name="mitm_addon_new_version">PCAPdroid mitm ایڈآن کو تازہ کرنا ضروری ہے</string>
+    <string name="mitm_addon_new_version">Sentrixa Capture mitm ایڈآن کو تازہ کرنا ضروری ہے</string>
     <string name="mitm_addon">mitm ایڈآن</string>
     <string name="update_action">تازہ کریں</string>
     <string name="export_failed">ایکسپورٹ ناکام ہوا</string>
@@ -279,7 +279,7 @@
     <string name="overview">جائزہ</string>
     <string name="string_http_request">HTTP درخواست</string>
     <string name="string_http_response">HTTP جواب</string>
-    <string name="payload_truncated">پے لوڈ منقطع ہے۔ اسے مکمل دکھانے کے لیے، کیپچر روکیں اور PCAPdroid ترتیبات سے \"%1$s\" فعال کریں</string>
+    <string name="payload_truncated">پے لوڈ منقطع ہے۔ اسے مکمل دکھانے کے لیے، کیپچر روکیں اور Sentrixa Capture ترتیبات سے \"%1$s\" فعال کریں</string>
     <string name="websocket">WebSocket</string>
     <string name="http">HTTP</string>
     <string name="payload">پے لوڈ</string>
@@ -291,7 +291,7 @@
     <string name="decrypted">ڈکرپٹڈ</string>
     <string name="decryption">ڈکرپشن</string>
     <string name="decryption_filter">حیثیت: %1$s</string>
-    <string name="connection_start_not_seen">PCAPdroid نے اس کنکشن کا آغاز نہیں دیکھا۔ کچھ معلومات غائب ہو سکتی ہیں</string>
+    <string name="connection_start_not_seen">Sentrixa Capture نے اس کنکشن کا آغاز نہیں دیکھا۔ کچھ معلومات غائب ہو سکتی ہیں</string>
     <string name="network_traffic">ٹریفک</string>
     <string name="warn_no_app_data">کوئی ایپلیکیشن ڈیٹا تبادلہ نہیں ہوا</string>
     <string name="waiting_application_data">ڈیٹا کا انتظار ہے</string>
@@ -308,14 +308,14 @@
     <string name="export_in_progress">ایکسپورٹ جاری ہے، براہ کرم انتظار کریں</string>
     <string name="geo_db_not_found">ڈیٹابیس نہیں ملا۔ جیو لوکیشن غیر فعال ہے</string>
     <string name="geo_db_missing">جیو لوکیشن ڈیٹابیس غائب ہے</string>
-    <string name="country_rules_warning">ملک پر مبنی فائر وال قواعد استعمال کرنے کے لیے، PCAPdroid ترتیبات سے جیو لوکیشن ڈیٹابیس ڈاؤن لوڈ کریں، ورنہ ملک پر مبنی قواعد غیر مؤثر رہیں گے</string>
+    <string name="country_rules_warning">ملک پر مبنی فائر وال قواعد استعمال کرنے کے لیے، Sentrixa Capture ترتیبات سے جیو لوکیشن ڈیٹابیس ڈاؤن لوڈ کریں، ورنہ ملک پر مبنی قواعد غیر مؤثر رہیں گے</string>
     <string name="database">ڈیٹابیس</string>
     <string name="built_on">بنایا گیا: %1$s</string>
     <string name="geo_db_download">تازہ ترین ڈیٹابیس ڈاؤن لوڈ کریں</string>
     <string name="size_x">سائز: %1$s</string>
     <string name="geo_db_delete">ڈیٹابیس حذف کریں۔ جیو لوکیشن غیر فعال ہو جائے گی</string>
     <string name="download">ڈاؤن لوڈ کریں</string>
-    <string name="connection_blocked">اس کنکشن کو PCAPdroid نے بلاک کر دیا ہے</string>
+    <string name="connection_blocked">اس کنکشن کو Sentrixa Capture نے بلاک کر دیا ہے</string>
     <string name="import_action">امپورٹ کریں</string>
     <string name="import_failed">امپورٹ ناکام ہوا</string>
     <string name="invalid_backup">غلط بیک اپ فارمیٹ</string>
@@ -340,23 +340,23 @@
     <string name="block_quick">QUIC بلاک کریں</string>
     <string name="block_private_dns">پرائیویٹ DNS بلاک کریں</string>
     <string name="block_private_dns_summary">DNS ٹریفک کا معائنہ کرنے کے لیے پرائیویٹ DNS کا پتہ لگائیں اور ممکنہ طور پر بلاک کریں۔ اسے غیر فعال کرنا ٹریفک تجزیے میں رکاوٹ ڈال سکتا ہے</string>
-    <string name="mitm_setup_wizard_intro">یہ وزرڈ آپ کو PCAPdroid mitm ایڈآن اور سرٹیفکیشن اتھارٹی کی انسٹالیشن میں رہنمائی کرے گا، جو <a href="%1$s">TLS ڈکرپشن</a> انجام دینے کے لیے درکار ہیں</string>
-    <string name="mitm_setup_wizard_done">PCAPdroid اب TLS ٹریفک ڈکرپٹ کرنے کے لیے تیار ہے\n\nان سیکیورٹی اقدامات کے بارے میں مزید جاننے کے لیے <a href="%1$s">صارف رہنما</a> دیکھیں جو ڈکرپشن کو روک سکتے ہیں اور انہیں کیسے نظرانداز کریں</string>
-    <string name="welcome_to_pcapdroid">PCAPdroid میں خوش آمدید</string>
+    <string name="mitm_setup_wizard_intro">یہ وزرڈ آپ کو Sentrixa Capture mitm ایڈآن اور سرٹیفکیشن اتھارٹی کی انسٹالیشن میں رہنمائی کرے گا، جو <a href="%1$s">TLS ڈکرپشن</a> انجام دینے کے لیے درکار ہیں</string>
+    <string name="mitm_setup_wizard_done">Sentrixa Capture اب TLS ٹریفک ڈکرپٹ کرنے کے لیے تیار ہے\n\nان سیکیورٹی اقدامات کے بارے میں مزید جاننے کے لیے <a href="%1$s">صارف رہنما</a> دیکھیں جو ڈکرپشن کو روک سکتے ہیں اور انہیں کیسے نظرانداز کریں</string>
+    <string name="welcome_to_pcapdroid">Sentrixa Capture میں خوش آمدید</string>
     <string name="app_intro_next_button">اگلا</string>
     <string name="app_intro_skip_button">چھوڑیں</string>
     <string name="app_intro_back_button">پیچھے</string>
     <string name="app_intro_done_button">مکمل</string>
-    <string name="app_intro_welcome_msg">PCAPdroid ایک رازداری دوست ایپ ہے جو آپ کو اپنے آلے کی ایپس کے بنائے گئے کنکشنز کو ٹریک اور تجزیہ کرنے دیتی ہے\n\nمزید برآں، یہ آپ کو ٹریفک کا PCAP ڈمپ ایکسپورٹ کرنے، میٹا ڈیٹا نکالنے اور بہت کچھ کرنے کی اجازت دیتی ہے!</string>
+    <string name="app_intro_welcome_msg">Sentrixa Capture ایک رازداری دوست ایپ ہے جو آپ کو اپنے آلے کی ایپس کے بنائے گئے کنکشنز کو ٹریک اور تجزیہ کرنے دیتی ہے\n\nمزید برآں، یہ آپ کو ٹریفک کا PCAP ڈمپ ایکسپورٹ کرنے، میٹا ڈیٹا نکالنے اور بہت کچھ کرنے کی اجازت دیتی ہے!</string>
     <string name="privacy_first">پہلے رازداری</string>
     <string name="app_intro_privacy_msg">ایپ کوئی ٹریکنگ، تجزیات یا فون ہوم انسدادی خصوصیات استعمال نہیں کرتی\n\nآپ کیسے یقین کر سکتے ہیں؟ اس کی <a href="%1$s">رازداری کی پالیسی</a> اور اس کا <a href="%2$s">سورس کوڈ</a> دیکھیں</string>
     <string name="country_and_asn">ملک اور ASN</string>
-    <string name="app_intro_geolocation_msg">PCAPdroid کسی دور دراز سرور کے ملک کا تعین کرنے کے لیے ایک مقامی ڈیٹابیس سے استفسار کر سکتا ہے\n\nآپ کو پہلے ایپ ترتیبات سے جیو لوکیشن ڈیٹابیس ڈاؤن لوڈ کرنا ہوگا</string>
-    <string name="vpn_setup_msg">PCAPdroid روٹ کے بغیر نیٹ ورک ٹریفک کیپچر کرنے کے لیے ایک VPN کی نقل کرتا ہے۔\n\nکیپچر شروع کرنے کے لیے، آپ کو اگلی اسکرین میں VPN درخواست قبول کرنی ہوگی۔\n\n<b>نوٹ:</b> جاری رکھنے کے لیے، اینڈرائیڈ ترتیبات سے کوئی بھی ترتیب شدہ Always-on VPN غیر فعال کریں</string>
+    <string name="app_intro_geolocation_msg">Sentrixa Capture کسی دور دراز سرور کے ملک کا تعین کرنے کے لیے ایک مقامی ڈیٹابیس سے استفسار کر سکتا ہے\n\nآپ کو پہلے ایپ ترتیبات سے جیو لوکیشن ڈیٹابیس ڈاؤن لوڈ کرنا ہوگا</string>
+    <string name="vpn_setup_msg">Sentrixa Capture روٹ کے بغیر نیٹ ورک ٹریفک کیپچر کرنے کے لیے ایک VPN کی نقل کرتا ہے۔\n\nکیپچر شروع کرنے کے لیے، آپ کو اگلی اسکرین میں VPN درخواست قبول کرنی ہوگی۔\n\n<b>نوٹ:</b> جاری رکھنے کے لیے، اینڈرائیڈ ترتیبات سے کوئی بھی ترتیب شدہ Always-on VPN غیر فعال کریں</string>
     <string name="app_intro_traffic_inspection">بلٹ ان ڈیکوڈرز کی بدولت HTTP درخواستوں، جوابات اور خام ڈیٹا کا معائنہ کرنا آسان ہے\n\nکوئی انکرپٹڈ کنکشن ہے؟ آپ ڈکرپٹڈ ڈیٹا حاصل کرنے کے لیے <a href="%1$s">TLS ڈکرپشن</a> فعال کر سکتے ہیں</string>
     <string name="app_intro_firewall_msg">مربوط <a href="%1$s">فائر وال</a> کے ساتھ آپ آسانی سے انفرادی ایپس، ڈومینز اور ممالک کی انٹرنیٹ رسائی بلاک کر سکتے ہیں\n\nاپنی رازداری کی حفاظت کے لیے حتمی آلہ حاصل کرنے کے لیے اسے بلٹ ان ٹریفک مرئیت کے ساتھ ملائیں</string>
     <string name="app_intro_malware_detection"><a href="%1$s">مالویئر پتہ لگانے</a> کی خصوصیت کے ساتھ اپنے آلے کی سیکیورٹی بڑھائیں\n\nتازہ ترین بلیک لسٹس کا استعمال کر کے، یہ بدنیت کنکشنز کا حقیقی وقت میں پتہ لگا سکتا ہے، بلاک کر سکتا ہے اور خبردار کر سکتا ہے</string>
-    <string name="app_intro_traffic_dump">PCAPdroid مزید تجزیے کے لیے ٹریفک کو معیاری PCAP فارمیٹ میں ڈمپ کرنے کے <a href="%1$s">متعدد طریقے</a> فراہم کرتا ہے\n\n<a href="%2$s">PCAPdroid ایکسٹینشنز آپشن</a> کے ذریعے، آپ پیکٹس میں ایپ کے نام شامل کر سکتے ہیں اور انہیں Wireshark میں دکھا سکتے ہیں</string>
+    <string name="app_intro_traffic_dump">Sentrixa Capture مزید تجزیے کے لیے ٹریفک کو معیاری PCAP فارمیٹ میں ڈمپ کرنے کے <a href="%1$s">متعدد طریقے</a> فراہم کرتا ہے\n\n<a href="%2$s">Sentrixa Capture ایکسٹینشنز آپشن</a> کے ذریعے، آپ پیکٹس میں ایپ کے نام شامل کر سکتے ہیں اور انہیں Wireshark میں دکھا سکتے ہیں</string>
     <string name="permission_granted">%1$s اجازت دے دی گئی</string>
     <string name="permission_grant_fail">%1$s اجازت نہیں دی جا سکی</string>
     <string name="connection_not_found">دیا گیا کنکشن نہیں مل سکا</string>
@@ -366,7 +366,7 @@
     <string name="capture_stopped_low_memory">کیپچر روک دیا گیا ہے</string>
     <string name="heap_usage">ہیپ استعمال</string>
     <string name="memory_usage">میموری استعمال</string>
-    <string name="vpn_lockdown_notice">جب PCAPdroid نہ چل رہا ہو (مثلاً ری بوٹ کے بعد) تو ایپس کو انٹرنیٹ رسائی سے روکنے کے لیے آپ PCAPdroid کو لاک ڈاؤن موڈ میں بطور always-on VPN مقرر کر سکتے ہیں۔\n\nکیا آپ اب VPN ترتیبات کھولنا چاہتے ہیں؟</string>
+    <string name="vpn_lockdown_notice">جب Sentrixa Capture نہ چل رہا ہو (مثلاً ری بوٹ کے بعد) تو ایپس کو انٹرنیٹ رسائی سے روکنے کے لیے آپ Sentrixa Capture کو لاک ڈاؤن موڈ میں بطور always-on VPN مقرر کر سکتے ہیں۔\n\nکیا آپ اب VPN ترتیبات کھولنا چاہتے ہیں؟</string>
     <string name="ip_mode">VPN IP پتے</string>
     <string name="ipv4_only">صرف IPv4</string>
     <string name="ipv6_only">صرف IPv6</string>
@@ -388,23 +388,23 @@
     <string name="payload_scams_notice">اس منظر میں حساس معلومات ہو سکتی ہیں، جیسے آپ کے پاس ورڈز اور رسائی ٹوکنز۔\n\nیہ معلومات کبھی کسی کو نہ دیں، یہ ایک دھوکہ دہی کی کوشش ہو سکتی ہے</string>
     <string name="cancel_action">منسوخ کریں</string>
     <string name="show_data_action">ڈیٹا دکھائیں</string>
-    <string name="remote_collector_notice">آپ نے PCAPdroid کو ٹریفک دور دراز سرور کو بھیجنے کے لیے ترتیب دیا ہے۔ سرور آپ کی حساس معلومات تک رسائی حاصل کر سکے گا۔\n\nاگر کسی نے آپ سے ایسا کرنے کو کہا ہے، تو یہ غالباً دھوکہ دہی کی کوشش ہے</string>
+    <string name="remote_collector_notice">آپ نے Sentrixa Capture کو ٹریفک دور دراز سرور کو بھیجنے کے لیے ترتیب دیا ہے۔ سرور آپ کی حساس معلومات تک رسائی حاصل کر سکے گا۔\n\nاگر کسی نے آپ سے ایسا کرنے کو کہا ہے، تو یہ غالباً دھوکہ دہی کی کوشش ہے</string>
     <string name="remote_server_warning">سیکیورٹی وجوہات کی بنا پر، دور دراز سرور \"%1$s\" کو ٹریفک بھیجنے کی اجازت نہیں ہے</string>
     <string name="warning">تنبیہ</string>
     <string name="paid_features_unlocked">ادا شدہ خصوصیات ان لاک ہو گئیں۔ اگر کیپچر چل رہا ہے تو اسے دوبارہ شروع کریں</string>
     <string name="build_info">بلڈ معلومات</string>
     <string name="tls_decryption_with_root_msg">روٹ کے ساتھ TLS ڈکرپشن چلانے کی صلاحیت ایک تجرباتی خصوصیت ہے۔ یہ معروف بگز کی فہرست ہے:\n\n
-- PCAPdroid میں آپ کو اصل ایپ کے بجائے mitm-addon ایپ سے پیدا ہونے والی ٹریفک نظر آئے گی\n
+- Sentrixa Capture میں آپ کو اصل ایپ کے بجائے mitm-addon ایپ سے پیدا ہونے والی ٹریفک نظر آئے گی\n
 - SSL کی لاگ کے ڈمپ کی حمایت نہیں ہے\n
-- جب ایپ فلٹر مقرر ہو، تو ڈکرپشن صرف ہدف ایپ کے لیے ہوگی، لیکن PCAPdroid پھر بھی دیگر ایپس کی ٹریفک دکھائے گا\n
+- جب ایپ فلٹر مقرر ہو، تو ڈکرپشن صرف ہدف ایپ کے لیے ہوگی، لیکن Sentrixa Capture پھر بھی دیگر ایپس کی ٹریفک دکھائے گا\n
 - اگر کیپچر شروع نہیں ہوتا، تو یقینی بنائیں کہ آپ واقعی iptables کمانڈ بطور روٹ چلا سکتے ہیں (مثلاً termux کے ذریعے)\n
 - یہ Android 12 اور بعد میں کام نہیں کر سکتا\n
-- اگر کوئی VPN ایپ چل رہی ہے، تو آپ کو یا تو ڈکرپشن کے لیے کوئی مخصوص ایپ ہدف بنانی چاہیے یا PCAPdroid mitm ایڈآن کو VPN سے خارج کرنا چاہیے، ورنہ ٹریفک ایک لوپ میں چلی جائے گی
+- اگر کوئی VPN ایپ چل رہی ہے، تو آپ کو یا تو ڈکرپشن کے لیے کوئی مخصوص ایپ ہدف بنانی چاہیے یا Sentrixa Capture mitm ایڈآن کو VPN سے خارج کرنا چاہیے، ورنہ ٹریفک ایک لوپ میں چلی جائے گی
 </string>
     <string name="unlock_token_summary">ایک ٹوکن جسے ایپ کے نان گوگل پلے بلڈز (مثلاً F-Droid/Github) میں ادا شدہ خصوصیات ان لاک کرنے کے لیے استعمال کیا جا سکتا ہے</string>
     <string name="unlock_token_error">ان لاک ٹوکن کی درخواست نہیں کی جا سکی [%1$d]: %2$s</string>
     <string name="access_paid_features_msg">ادا شدہ خصوصیات تک رسائی کا طریقہ جاننے کے لیے <a href="%1$s">صارف رہنما</a> دیکھیں</string>
-    <string name="license_service_unavailable">PCAPdroid لائسنس سروس فی الحال دستیاب نہیں ہے۔ براہ کرم کچھ منٹ میں دوبارہ کوشش کریں</string>
+    <string name="license_service_unavailable">Sentrixa Capture لائسنس سروس فی الحال دستیاب نہیں ہے۔ براہ کرم کچھ منٹ میں دوبارہ کوشش کریں</string>
     <string name="requesting_unlock_token">ان لاک ٹوکن کی درخواست ہو رہی ہے، براہ کرم انتظار کریں</string>
     <string name="show_action">دکھائیں</string>
     <string name="show_connection">کنکشن دکھائیں</string>
@@ -453,13 +453,13 @@
     <string name="write_ext_storage_failed">بیرونی اسٹوریج میں لکھنا ناکام ہوا۔ تفصیلات کے لیے ایپ لاگ چیک کریں</string>
     <string name="username">صارف نام</string>
     <string name="password">پاس ورڈ</string>
-    <string name="mitm_addon_autostart_workaround">mitm ایڈآن سے کنکشن ناکام ہوا۔ ایک متبادل حل کے طور پر، آپ mitm ایڈآن ایپ کھولنے اور پھر اسے بند کیے بغیر PCAPdroid پر واپس جانے کی کوشش کر سکتے ہیں۔ کیا آپ اسے اب کھولنا چاہتے ہیں؟</string>
+    <string name="mitm_addon_autostart_workaround">mitm ایڈآن سے کنکشن ناکام ہوا۔ ایک متبادل حل کے طور پر، آپ mitm ایڈآن ایپ کھولنے اور پھر اسے بند کیے بغیر Sentrixa Capture پر واپس جانے کی کوشش کر سکتے ہیں۔ کیا آپ اسے اب کھولنا چاہتے ہیں؟</string>
     <string name="qr_license_confirm">کیا آپ درج ذیل ان لاک ٹوکن کا استعمال کرتے ہوئے \"%1$s\" آلے کے لیے لائسنس بنانا چاہتے ہیں؟</string>
     <string name="invalid_license">غلط لائسنس</string>
     <string name="connection_error">کنکشن خرابی: %1$s</string>
     <string name="activate_via_qr_code">QR کوڈ کے ذریعے فعال کریں</string>
     <string name="qr_code_expired">QR کوڈ کی میعاد ختم ہو گئی۔ ایک نیا QR کوڈ بنائیں اور دوبارہ کوشش کریں</string>
-    <string name="qr_info_text">Google Play سے PCAPdroid انسٹال کریں اور اس QR کوڈ کو اسکین کریں</string>
+    <string name="qr_info_text">Google Play سے Sentrixa Capture انسٹال کریں اور اس QR کوڈ کو اسکین کریں</string>
     <string name="qr_purchase_required">QR کوڈ فعال سازی کے ساتھ آگے بڑھنے کے لیے ایک ان لاک ٹوکن خریدیں</string>
     <string name="license_limit_reached">آپ اس ان لاک ٹوکن کے لیے لائسنسز کی حد تک پہنچ گئے ہیں۔ مزید لائسنسز بنانے کے لیے ایک نیا ٹوکن خریدیں</string>
     <string name="license_error">لائسنس بنانے میں خرابی [%1$d]: %2$s</string>
@@ -481,7 +481,7 @@
     <string name="unsupported_pcap_datalink">فائل میں ایک غیر معاون ڈیٹا لنک ہے</string>
     <string name="pcap_file_not_exists">مخصوص فائل موجود نہیں ہے</string>
     <string name="root_capture_start_failed">کیپچر شروع کرنے میں ناکامی۔ یقینی بنائیں کہ آلہ Magisk کے ساتھ روٹ کیا گیا ہے</string>
-    <string name="root_capture_pcapd_start_failure">کیپچر شروع کرنے میں ناکامی۔ یقینی بنائیں کہ آپ PCAPdroid کو روٹ رسائی دیتے ہیں</string>
+    <string name="root_capture_pcapd_start_failure">کیپچر شروع کرنے میں ناکامی۔ یقینی بنائیں کہ آپ Sentrixa Capture کو روٹ رسائی دیتے ہیں</string>
     <string name="pcap_read_error">کیپچر فائل پڑھنے میں خرابی۔ تفصیلات کے لیے لاگ چیک کریں</string>
     <string name="pcap_file_load_aborted">کیپچر لوڈنگ منسوخ ہو گئی</string>
     <string name="host_resolution_failed">"میزبان %1$s کو ریزولو نہیں کیا جا سکا</string>
@@ -492,11 +492,11 @@
     <string name="mitm_doze_notice">بیٹری آپٹیمائزیشن mitm ایڈآن میں مداخلت کر سکتی ہے</string>
     <string name="redirected">ری ڈائریکٹ شدہ</string>
     <string name="connection_redirected_port_map">اس کنکشن کو پورٹ میپنگ قاعدے کی وجہ سے ری ڈائریکٹ کیا گیا ہے</string>
-    <string name="dnscrypt_how_to">PCAPdroid کے ساتھ DoH / DNSCrypt کیسے استعمال کریں</string>
+    <string name="dnscrypt_how_to">Sentrixa Capture کے ساتھ DoH / DNSCrypt کیسے استعمال کریں</string>
     <string name="never">کبھی نہیں</string>
     <string name="always">ہمیشہ</string>
     <string name="for_connections_to_decrypt">صرف ڈکرپٹ کیے جانے والے کنکشنز کے لیے</string>
-    <string name="decrypt_quic_notice">QUIC کو ڈکرپٹ کرنا فی الحال معاون نہیں ہے۔ ایک متبادل حل کے طور پر، کیپچر روکیں اور PCAPdroid ترتیبات میں QUIC بلاک کرنے کا آپشن منتخب کریں</string>
+    <string name="decrypt_quic_notice">QUIC کو ڈکرپٹ کرنا فی الحال معاون نہیں ہے۔ ایک متبادل حل کے طور پر، کیپچر روکیں اور Sentrixa Capture ترتیبات میں QUIC بلاک کرنے کا آپشن منتخب کریں</string>
     <string name="target_apps">ہدف ایپس</string>
     <string name="target_apps_help">کیپچر کرنے کے لیے ایپلیکیشنز منتخب کریں</string>
     <string name="headers">ہیڈرز</string>
@@ -530,10 +530,10 @@
     <string name="errno_ehostunreach">میزبان تک کوئی راستہ نہیں</string>
     <string name="errno_ehostunreach_msg">سسٹم منزل میزبان تک کوئی راستہ نہیں پا سکتا</string>
     <string name="dns_conn_info">DNS ایک ڈومین نام کو IP پتے میں ترجمہ کرتا ہے۔ اصل ڈیٹا عام طور پر بعد کے HTTPS/TLS کنکشنز پر تبادلہ ہوتا ہے</string>
-    <string name="tls_conn_info">TLS/HTTPS ٹریفک انکرپٹڈ ہے۔ اس ٹریفک کا معائنہ کرنے کے لیے، آپ کو اسے ڈکرپٹ کرنا ہوگا۔ تفصیلات کے لیے PCAPdroid <a href="%1$s">صارف رہنما</a> دیکھیں</string>
+    <string name="tls_conn_info">TLS/HTTPS ٹریفک انکرپٹڈ ہے۔ اس ٹریفک کا معائنہ کرنے کے لیے، آپ کو اسے ڈکرپٹ کرنا ہوگا۔ تفصیلات کے لیے Sentrixa Capture <a href="%1$s">صارف رہنما</a> دیکھیں</string>
     <string name="tls_decryption_unsupported_target">TLS ڈکرپشن کے لیے Android 7 یا نیا اور ایک x86_64/aarch64 آلہ درکار ہے</string>
     <string name="filename_prefix">فائل نام سابقہ</string>
-    <string name="filename_prefix_description">PCAPdroid کے ذریعے ایکسپورٹ کی گئی فائلوں، مثلاً PCAP فائلوں، کے لیے سابقہ مقرر کریں</string>
+    <string name="filename_prefix_description">Sentrixa Capture کے ذریعے ایکسپورٹ کی گئی فائلوں، مثلاً PCAP فائلوں، کے لیے سابقہ مقرر کریں</string>
     <string name="no_requests">کوئی درخواست نہیں</string>
     <string name="item_not_found">مخصوص آئٹم نہیں مل سکا</string>
     <string name="connection_number">کنکشن #%1$d</string>
@@ -566,8 +566,8 @@
     <string name="connections_log_size_entry">%1$s (~%2$d MB RAM استعمال شدہ)</string>
     <string name="capture_list_files_changed">کیپچرز ڈسک پر تبدیل ہوئے، فہرست تازہ ہو گئی</string>
     <string name="permission_required">اجازت درکار ہے</string>
-    <string name="local_network_notice">اینڈرائیڈ 17 سے، ایپس کو مقامی نیٹ ورک کے آلات سے منسلک ہونے سے پہلے اجازت لینی ہوگی۔ PCAPdroid کو تمام نیٹ ورک کنکشنز، بشمول مقامی آلات کی طرف جانے والے کنکشنز، کی نگرانی کرنے کے لیے \"قریبی آلات\" کی اجازت درکار ہے</string>
-    <string name="local_network_permission_denied">کیپچر شروع کرنے کے لیے PCAPdroid کو \"قریبی آلات\" کی اجازت درکار ہے۔ آپ کو یہ ایپ اجازتیں ترتیبات سے دستی طور پر دینی ہوگی</string>
+    <string name="local_network_notice">اینڈرائیڈ 17 سے، ایپس کو مقامی نیٹ ورک کے آلات سے منسلک ہونے سے پہلے اجازت لینی ہوگی۔ Sentrixa Capture کو تمام نیٹ ورک کنکشنز، بشمول مقامی آلات کی طرف جانے والے کنکشنز، کی نگرانی کرنے کے لیے \"قریبی آلات\" کی اجازت درکار ہے</string>
+    <string name="local_network_permission_denied">کیپچر شروع کرنے کے لیے Sentrixa Capture کو \"قریبی آلات\" کی اجازت درکار ہے۔ آپ کو یہ ایپ اجازتیں ترتیبات سے دستی طور پر دینی ہوگی</string>
     <string name="local_network_permission_required">پیکٹس کیپچر کرنے کے لیے \"قریبی آلات\" کی اجازت درکار ہے</string>
     <string name="grant_permission_action">اجازت دیں</string>
     <string name="open_settings">ترتیبات کھولیں</string>
@@ -587,13 +587,13 @@
     <string name="merge_action">ضم کریں</string>
     <string name="replace_action">تبدیل کریں</string>
     <string name="keep_current_action">موجودہ رکھیں</string>
-    <string name="mitm_addon_not_available">TLS ڈکرپشن کے لیے PCAPdroid mitm ایڈآن درکار ہے، جو اس بلڈ میں دستیاب نہیں ہے</string>
+    <string name="mitm_addon_not_available">TLS ڈکرپشن کے لیے Sentrixa Capture mitm ایڈآن درکار ہے، جو اس بلڈ میں دستیاب نہیں ہے</string>
     <string name="import_anyway_action">پھر بھی امپورٹ کریں</string>
     <string name="and_n_more">اور %1$d مزید</string>
     <string name="import_sensitive_prefs_confirm">یہ بیک اپ کچھ حساس ترتیبات تبدیل کرتا ہے، جنہیں آپ کے آلے کی ٹریفک کسی بدنیت سرور کی طرف موڑنے کے لیے استعمال کیا جا سکتا ہے:\n%1$s\n\nصرف اسی صورت میں جاری رکھیں جب آپ نے یہ بیک اپ خود بنایا ہو۔ اگر یہ کسی اور سے آیا ہے تو امپورٹ منسوخ کریں۔</string>
     <string name="restart_app_action">ایپ دوبارہ شروع کریں</string>
     <string name="skipped_prefs_import">نوٹ: درج ذیل ترتیبات امپورٹ نہیں کی جا سکیں، کیونکہ وہ نامعلوم یا غلط ہیں:\n%1$s</string>
-    <string name="always_on_vpn_stop_notice">PCAPdroid کے لیے Always-on VPN فعال ہے، اس لیے آپ کو کیپچر اینڈرائیڈ ترتیبات سے روکنا ہوگا۔\n\nکیا آپ ابھی VPN ترتیبات کھولنا چاہتے ہیں؟</string>
+    <string name="always_on_vpn_stop_notice">Sentrixa Capture کے لیے Always-on VPN فعال ہے، اس لیے آپ کو کیپچر اینڈرائیڈ ترتیبات سے روکنا ہوگا۔\n\nکیا آپ ابھی VPN ترتیبات کھولنا چاہتے ہیں؟</string>
     <string name="auto_update">خودکار اپ ڈیٹ</string>
     <string name="geo_db_auto_update_summary">ہر ماہ نیا ڈیٹابیس خودکار طور پر ڈاؤن لوڈ کریں</string>
 </resources>

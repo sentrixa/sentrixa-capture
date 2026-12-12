@@ -104,7 +104,7 @@
     <string name="proxy_port">Port de proxy</string>
     <string name="root_capture">Capturer comme administrateur</string>
     <string name="enable_socks5_proxy_summary">Rediriger toutes les connexions TCP vers un proxy SOCKS5</string>
-    <string name="root_capture_summary">Autorise le lancement de PCAPdroid avec d\'autres applications de VPN</string>
+    <string name="root_capture_summary">Autorise le lancement de Sentrixa Capture avec d\'autres applications de VPN</string>
     <string name="socks5_proxy">Activer le proxy SOCKS5</string>
     <string name="capture_prefs">Capture</string>
     <string name="packets_dropped">Paquets ignorés</string>
@@ -115,7 +115,7 @@
     <string name="ctrl_consent">Une application voudrait capturer le trafic de l\'appareil.
 \nRefusez si vous n\'est pas sûr(e)</string>
     <string name="pending_transaction">Veuillez terminer votre transaction pour débloquer cette fonctionnalité</string>
-    <string name="ctrl_consent_title">Requête de contrôle de PCAPdroid</string>
+    <string name="ctrl_consent_title">Requête de contrôle de Sentrixa Capture</string>
     <string name="security">Sécurité</string>
     <string name="internet">Internet</string>
     <string name="reset">Rétablir</string>
@@ -123,8 +123,8 @@
     <string name="all_interfaces">Tous les interfaces</string>
     <string name="edit_filter">Modifier le filtre</string>
     <string name="edit_list">Modifier la liste</string>
-    <string name="ctrl_consent_denied">PCAPdroid : la requête de contrôle a été refusée</string>
-    <string name="ctrl_consent_allowed">PCAPdroid : la requête de contrôle a été acceptée</string>
+    <string name="ctrl_consent_denied">Sentrixa Capture : la requête de contrôle a été refusée</string>
+    <string name="ctrl_consent_allowed">Sentrixa Capture : la requête de contrôle a été acceptée</string>
     <string name="capturing_from">Capture des paquets depuis « %1$s »</string>
     <string name="hidden_connections_rules">Règles de connexions masquées</string>
     <string name="list_is_empty">La liste est vide</string>
@@ -150,7 +150,7 @@
     <string name="name_value">%1$s : %2$s</string>
     <string name="country_val">Pays : %1$s</string>
     <string name="send_report">Envoyer le rapport</string>
-    <string name="control_permissions_summary">Vérifier quelles applications peuvent contrôler la capture de PCAPdroid</string>
+    <string name="control_permissions_summary">Vérifier quelles applications peuvent contrôler la capture de Sentrixa Capture</string>
     <string name="control_permissions">Contrôle des autorisations</string>
     <string name="start_at_boot">Lancer au démarrage</string>
     <string name="start_at_boot_summary">Capturer dès le lancement</string>
@@ -176,7 +176,7 @@
     <string name="malware_status_update_failed">Certaines listes sont obsolètes</string>
     <string name="malware_detection_learn_more">En apprendre plus sur la fonctionnalité de détection de virus</string>
     <string name="private_dns_hinders_detection">Les DNS privés empêchent la détection</string>
-    <string name="private_dns_message_notice">Un DNS privé empêche PCAPdroid d\'inspecter le trafic DNS. Vous pouvez le désactiver dans les préférences réseau du système Android</string>
+    <string name="private_dns_message_notice">Un DNS privé empêche Sentrixa Capture d\'inspecter le trafic DNS. Vous pouvez le désactiver dans les préférences réseau du système Android</string>
     <string name="block">Bloquer…</string>
     <string name="firewall">Pare-feu</string>
     <string name="blocked_pkts">Bloqué</string>
@@ -242,7 +242,7 @@
     <string name="geo_db_download">Télécharger la dernière base de données</string>
     <string name="size_x">Taille : %1$s</string>
     <string name="built_on">Construit avec : %1$s</string>
-    <string name="connection_blocked">Cette connexion a été bloquée par PCAPdroid</string>
+    <string name="connection_blocked">Cette connexion a été bloquée par Sentrixa Capture</string>
     <string name="invalid_backup">Format de sauvegarde invalide</string>
     <string name="rules_import_success">%1$d règles importées</string>
     <string name="keep_action">Garder</string>
@@ -280,7 +280,7 @@
     <string name="app_intro_skip_button">Passer</string>
     <string name="app_intro_back_button">Retour</string>
     <string name="app_intro_done_button">Terminé</string>
-    <string name="welcome_to_pcapdroid">Bienvenue sur PCAPdroid</string>
+    <string name="welcome_to_pcapdroid">Bienvenue sur Sentrixa Capture</string>
     <string name="socks5_info">Proxy SOCKS5 : %1$s:%2$d</string>
     <string name="cancel_action">Annuler</string>
     <string name="warning">Attention</string>
@@ -298,27 +298,27 @@
     <string name="ip_mode">Adresses IP VPN</string>
     <string name="mitm_setup_wizard">Assistance de configuration Mitm</string>
     <string name="mitm_start_failed">"Le service mitm n\'a pu être lancé. Veuillez ouvrir  ce greffon manuellement et réessayez"</string>
-    <string name="mitm_addon_new_version">Le greffon mitm de PCAPdroid doit être mis à jour</string>
+    <string name="mitm_addon_new_version">Le greffon mitm de Sentrixa Capture doit être mis à jour</string>
     <string name="full_payload">Charge utile complète</string>
     <string name="waiting_application_data">En attente des données</string>
     <string name="no_root_firewall">Pare-feu non-root</string>
     <string name="block_quick">Bloquer QUIC</string>
     <string name="paid_feature">Fonctionnalité payante</string>
     <string name="firewall_purchase_msg">Achetez la fonctionnalité <i>%1$s</i> pour commencer à bloquer des connexions</string>
-    <string name="app_intro_geolocation_msg">PCAPdroid peut demander à une base de données locale le pays du serveur distant
+    <string name="app_intro_geolocation_msg">Sentrixa Capture peut demander à une base de données locale le pays du serveur distant
 \n
 \nVous devez d\'abord télécharger cette base de géolocalisation depuis les préférences de l\'application</string>
-    <string name="install_the_mitm_addon">Installer <a href="%1$s">le greffon mitm</a> de PCAPdroid</string>
+    <string name="install_the_mitm_addon">Installer <a href="%1$s">le greffon mitm</a> de Sentrixa Capture</string>
     <string name="app_blocked_info">L\'application %1$s a été bloquée par le pare-feu</string>
     <string name="paid_features_unlocked">Les fonctionnalités payantes ont été débloquées. Relancez la capture si déjà lancée</string>
     <string name="access_paid_features_msg">Consultez <a href="%1$s">le guide utilisateur</a> pour savoir comment accéder aux fonctionnalités payantes</string>
     <string name="unlock_token_error">Le \"unlock token\" [%1$d] n\'a pu être demandé : %2$s</string>
     <string name="show_action">Afficher</string>
-    <string name="license_service_unavailable">Le service de licences PCAPdroid n\'est actuellement pas disponible. Veuillez réessayer dans quelques instants</string>
+    <string name="license_service_unavailable">Le service de licences Sentrixa Capture n\'est actuellement pas disponible. Veuillez réessayer dans quelques instants</string>
     <string name="requesting_unlock_token">Demande d\'un \"unlock token\", veuillez patienter</string>
     <string name="vpn_exemptions">Exemptions VPN</string>
     <string name="remote_server_warning">Pour des raisons de sécurité, envoyer du trafic au serveur distant \"%1$s\" n\'est pas autorisé</string>
-    <string name="vpn_setup_msg">PCAPdroid simule un VPN pour pouvoir capturer le trafic réseau sans être root. \n \nPour lancer la capture, vous devez accepter la requête VPN de la page suivante.\n\n<b>NOTE:</b> pour continuer, désactivez tout \"VPN permanent\" que vous auriez configuré depuis les paramètres Android</string>
+    <string name="vpn_setup_msg">Sentrixa Capture simule un VPN pour pouvoir capturer le trafic réseau sans être root. \n \nPour lancer la capture, vous devez accepter la requête VPN de la page suivante.\n\n<b>NOTE:</b> pour continuer, désactivez tout \"VPN permanent\" que vous auriez configuré depuis les paramètres Android</string>
     <string name="vpn_exemptions_summary">Exclure certaines applications de la connexion VPN. Leur trafic ne pourra pas être suivi</string>
     <string name="payload_scams_notice">Cette vue peut contenir des informations sensibles, comme des mots de passe ou des jetons d\'accès.
 \n
@@ -348,8 +348,8 @@
     <string name="dump_extensions_summary">Enrichir le format de capture de paquet avec des métadonnées additionnelles, telles que l\'application qui a envoyé/reçu un paquet donné</string>
     <string name="malicious_connection_description">Une connexion de l\'application \"%1$s\" a déclenché une règle de détection de malware (%2$s)</string>
     <string name="cert_exported_now_installed">Certificat exporté, installez-le maintenant à partir des paramètres Android</string>
-    <string name="payload_truncated">La charge utile est tronquée. Pour le voir intégralement, arrêtez la capture et activez \"%1$s\" à partir des réglages de PCAPdroid</string>
-    <string name="dump_extensions">Extensions PCAPdroid</string>
+    <string name="payload_truncated">La charge utile est tronquée. Pour le voir intégralement, arrêtez la capture et activez \"%1$s\" à partir des réglages de Sentrixa Capture</string>
+    <string name="dump_extensions">Extensions Sentrixa Capture</string>
     <string name="add_action">Ajouter</string>
     <string name="required">obligatoire</string>
     <string name="rule_exists">Règle déjà définie</string>
@@ -363,7 +363,7 @@
     <string name="qr_license_confirm">Voulez-vous générer une licence pour l\'appareil \"%1$s\" en utilisant le jeton de déverrouillage suivant ?</string>
     <string name="invalid_license">Licence invalide</string>
     <string name="activate_via_qr_code">Activer par QR code</string>
-    <string name="qr_info_text">Installez PCAPdroid depuis Google Play et scannez ce QR code</string>
+    <string name="qr_info_text">Installez Sentrixa Capture depuis Google Play et scannez ce QR code</string>
     <string name="remove_from_fw_whitelist">Supprimer de la liste autorisée du pare-feu</string>
     <string name="destination_port">Port de destination</string>
     <string name="items_delete_confirm">Supprimer les éléments sélectionnés ?</string>
@@ -381,14 +381,14 @@
     <string name="tcp_exporter">Exporteur TCP</string>
     <string name="tcp_udp_exporter">Exporter TCP/UDP</string>
     <string name="tcp_exporter_info">Envoyer le PCAP à un serveur TCP distant (pcap-over-ip)</string>
-    <string name="dump_extensions_how_to">Comment afficher les extensions des dumps PCAPdroid dans Wireshark</string>
-    <string name="no_permissions_set_info">Aucune permission accordée. Invoque PCAPdroid via StartActivityForResult pour montrer la demande de permission</string>
+    <string name="dump_extensions_how_to">Comment afficher les extensions des dumps Sentrixa Capture dans Wireshark</string>
+    <string name="no_permissions_set_info">Aucune permission accordée. Invoque Sentrixa Capture via StartActivityForResult pour montrer la demande de permission</string>
     <string name="generate_api_key">Générer une clé d\'API</string>
     <string name="show_api_key">Montrer la clé d\'API</string>
     <string name="api_key">Clé d\'API</string>
     <string name="api_key_discard_confirm">Voulez-vous vraiment révoquer la clé d\'API actuelle et en générer une nouvelle ?</string>
     <string name="malicious_connections_notice">Les listes noires peuvent contenir des faux positifs. Assurez-vous de vérifier la réputation de l\'adresse IP/du domaine en ligne. Vous pouvez exclure des faux positifs par une liste blanche de logiciels malveillants</string>
-    <string name="export_ca_certificate">Exporter le certificat du CA de PCAPdroid, puis ouvrez les paramètres Android \"Chiffrement et identifiants\" et choisissez \"Installer un certificat\" en tant que \"Certificat CA\"</string>
+    <string name="export_ca_certificate">Exporter le certificat du CA de Sentrixa Capture, puis ouvrez les paramètres Android \"Chiffrement et identifiants\" et choisissez \"Installer un certificat\" en tant que \"Certificat CA\"</string>
     <string name="tcp_collector_info">Collecteur TCP : %1$s:%2$d</string>
     <string name="select">Sélectionner</string>
     <string name="allow_for_app">Autoriser pour %1$s…</string>
@@ -403,43 +403,43 @@
     <string name="payload_size_threshold">Seuil de taille de charge utile</string>
     <string name="method_filter">Méthode : %1$s</string>
     <string name="content_type_filter">Content-Type : %1$s</string>
-    <string name="install_ca_certificate">Installez le certificat CA de PCAPdroid en choisissant « VPN et applications ». Android vous demandera votre code de verrouillage ou mot de passe</string>
-    <string name="ca_cert_export_failed">Une erreur s\'est produite lors de l\'exportation du certificat CA\n\nSi votre appareil utilise Autostart ou un logiciel similaire pour limiter l\'exécution des services en arrière-plan, assurez-vous d\'<a href="%1$s">autoriser PCAPdroid</a></string>
-    <string name="mitm_addon_bad_version">Version du greffon mitm de PCAPdroid incorrecte. Veuillez installer la version %1$s et réessayer</string>
+    <string name="install_ca_certificate">Installez le certificat CA de Sentrixa Capture en choisissant « VPN et applications ». Android vous demandera votre code de verrouillage ou mot de passe</string>
+    <string name="ca_cert_export_failed">Une erreur s\'est produite lors de l\'exportation du certificat CA\n\nSi votre appareil utilise Autostart ou un logiciel similaire pour limiter l\'exécution des services en arrière-plan, assurez-vous d\'<a href="%1$s">autoriser Sentrixa Capture</a></string>
+    <string name="mitm_addon_bad_version">Version du greffon mitm de Sentrixa Capture incorrecte. Veuillez installer la version %1$s et réessayer</string>
     <string name="mitm_addon_update_available">Une nouvelle mise à jour du greffon mitm est disponible. Mettez à jour pour obtenir les dernières corrections de bogues</string>
     <string name="mitm_addon">greffon mitm</string>
     <string name="full_payload_summary">Afficher la charge utile complète des connexions (p. ex. la requête et la réponse HTTP complètes). Cela nécessite beaucoup de mémoire, à ne pas utiliser sur la durée</string>
-    <string name="connection_start_not_seen">PCAPdroid n\'a pas vu le début de cette connexion. Certaines informations peuvent manquer</string>
+    <string name="connection_start_not_seen">Sentrixa Capture n\'a pas vu le début de cette connexion. Certaines informations peuvent manquer</string>
     <string name="text">Texte</string>
     <string name="display_as_text">Afficher en texte</string>
     <string name="display_as_hexdump">Afficher en hexadécimal</string>
     <string name="geolocation_summary">Afficher les informations de pays et d\'ASN en effectuant des recherches hors ligne</string>
     <string name="exporting">Exportation…</string>
     <string name="export_in_progress">Exportation en cours, veuillez patienter</string>
-    <string name="country_rules_warning">Pour utiliser les règles de pare-feu basées sur le pays, téléchargez la base de données de géolocalisation depuis les paramètres de PCAPdroid, sinon les règles basées sur le pays seront inefficaces</string>
+    <string name="country_rules_warning">Pour utiliser les règles de pare-feu basées sur le pays, téléchargez la base de données de géolocalisation depuis les paramètres de Sentrixa Capture, sinon les règles basées sur le pays seront inefficaces</string>
     <string name="firewall_summary">Bloquer l\'accès à Internet des applications, configurer des règles pour des domaines et adresses IP spécifiques. Fonctionne uniquement avec la capture non-root</string>
     <string name="block_private_dns_summary">Détecter et éventuellement bloquer les DNS privés pour inspecter le trafic DNS. Désactiver cette option peut entraver l\'analyse du trafic</string>
-    <string name="mitm_setup_wizard_intro">Cet assistant vous guidera dans l\'installation du greffon mitm de PCAPdroid et de l\'autorité de certification, nécessaires pour effectuer le <a href="%1$s">décryptage TLS</a></string>
-    <string name="mitm_setup_wizard_done">PCAPdroid est maintenant prêt à décrypter le trafic TLS\n\nConsultez le <a href="%1$s">guide d\'utilisation</a> pour en savoir plus sur les mesures de sécurité qui peuvent empêcher le décryptage et comment les contourner</string>
-    <string name="app_intro_welcome_msg">PCAPdroid est une application respectueuse de la vie privée qui vous permet de suivre et d\'analyser les connexions établies par les applications de votre appareil\n\nDe plus, elle vous permet d\'exporter une extraction PCAP du trafic, d\'extraire des métadonnées et bien plus encore !</string>
+    <string name="mitm_setup_wizard_intro">Cet assistant vous guidera dans l\'installation du greffon mitm de Sentrixa Capture et de l\'autorité de certification, nécessaires pour effectuer le <a href="%1$s">décryptage TLS</a></string>
+    <string name="mitm_setup_wizard_done">Sentrixa Capture est maintenant prêt à décrypter le trafic TLS\n\nConsultez le <a href="%1$s">guide d\'utilisation</a> pour en savoir plus sur les mesures de sécurité qui peuvent empêcher le décryptage et comment les contourner</string>
+    <string name="app_intro_welcome_msg">Sentrixa Capture est une application respectueuse de la vie privée qui vous permet de suivre et d\'analyser les connexions établies par les applications de votre appareil\n\nDe plus, elle vous permet d\'exporter une extraction PCAP du trafic, d\'extraire des métadonnées et bien plus encore !</string>
     <string name="app_intro_privacy_msg">L\'application n\'utilise aucune fonctionnalité intrusive de pistage, d\'analyse ou de communication cachée\n\nComment en être sûr ? Consultez sa <a href="%1$s">politique de confidentialité</a> et son <a href="%2$s">code source</a></string>
     <string name="app_intro_traffic_inspection">Inspecter les requêtes HTTP, les réponses et les données brutes est facile grâce aux décodeurs intégrés\n\nUne connexion cryptée ? Vous pouvez activer le <a href="%1$s">décryptage TLS</a> pour obtenir les données décryptées</string>
     <string name="app_intro_firewall_msg">Avec le <a href="%1$s">pare-feu</a> intégré, vous pouvez facilement bloquer l\'accès à Internet d\'applications, de domaines et de pays\n\nCombinez cela avec la visibilité du trafic intégrée pour obtenir l\'outil ultime de protection de votre vie privée</string>
     <string name="app_intro_malware_detection">Renforcez la sécurité de votre appareil avec la fonctionnalité de <a href="%1$s">détection de virus</a>\n\nEn utilisant des listes de bannissements à jour, elle peut détecter, bloquer et signaler les connexions malveillantes en temps réel</string>
-    <string name="app_intro_traffic_dump">PCAPdroid propose <a href="%1$s">plusieurs façons</a> d\'extraire le trafic au format PCAP standard pour une analyse approfondie\n\nVia l\'<a href="%2$s">option des extensions PCAPdroid</a>, vous pouvez ajouter les noms des applications aux paquets et les afficher dans Wireshark</string>
-    <string name="vpn_lockdown_notice">Pour empêcher les applications d\'accéder à Internet lorsque PCAPdroid n\'est pas en cours d\'exécution (p. ex. après un redémarrage), vous pouvez définir PCAPdroid comme VPN permanent en mode blocage.\n\nVoulez-vous ouvrir les paramètres VPN maintenant ?</string>
+    <string name="app_intro_traffic_dump">Sentrixa Capture propose <a href="%1$s">plusieurs façons</a> d\'extraire le trafic au format PCAP standard pour une analyse approfondie\n\nVia l\'<a href="%2$s">option des extensions Sentrixa Capture</a>, vous pouvez ajouter les noms des applications aux paquets et les afficher dans Wireshark</string>
+    <string name="vpn_lockdown_notice">Pour empêcher les applications d\'accéder à Internet lorsque Sentrixa Capture n\'est pas en cours d\'exécution (p. ex. après un redémarrage), vous pouvez définir Sentrixa Capture comme VPN permanent en mode blocage.\n\nVoulez-vous ouvrir les paramètres VPN maintenant ?</string>
     <string name="notifications_notice">L\'application utilise les notifications pour envoyer des alertes en cas d\'événements anormaux. Accordez-lui l\'autorisation d\'envoyer des notifications à l\'écran suivant</string>
     <string name="port_map_exemptions">Exemptions</string>
     <string name="port_map_exemptions_help">Sélectionnez les applications à exclure de la redirection de port. Pour éviter les boucles de trafic, vous devriez exclure les applications qui doivent joindre leurs serveurs d\'origine pour s\'initialiser (p. ex. les résolveurs DNS-over-HTTPS)</string>
     <string name="block_new_apps">Bloquer les applications récemment installées</string>
-    <string name="remote_collector_notice">Vous avez configuré PCAPdroid pour envoyer le trafic à un serveur distant. Le serveur pourra accéder à vos informations sensibles.\n\nSi quelqu\'un vous a demandé de faire cela, il s\'agit probablement d\'une tentative d\'arnaque</string>
+    <string name="remote_collector_notice">Vous avez configuré Sentrixa Capture pour envoyer le trafic à un serveur distant. Le serveur pourra accéder à vos informations sensibles.\n\nSi quelqu\'un vous a demandé de faire cela, il s\'agit probablement d\'une tentative d\'arnaque</string>
     <string name="tls_decryption_with_root_msg">La possibilité d\'exécuter le décryptage TLS avec un accès root est une fonctionnalité expérimentale. Voici la liste des bogues connus :\n\n
-- dans PCAPdroid, vous verrez le trafic tel qu\'il a été généré par l\'application greffon mitm à la place de l\'application d\'origine\n
+- dans Sentrixa Capture, vous verrez le trafic tel qu\'il a été généré par l\'application greffon mitm à la place de l\'application d\'origine\n
 - l\'extraction du keylog SSL n\'est pas prise en charge\n
-- lorsqu\'un filtre d\'application est défini, le décryptage ne se produira que pour l\'application ciblée, mais PCAPdroid affichera tout de même le trafic des autres applications\n
+- lorsqu\'un filtre d\'application est défini, le décryptage ne se produira que pour l\'application ciblée, mais Sentrixa Capture affichera tout de même le trafic des autres applications\n
 - si la capture ne démarre pas, assurez-vous que vous pouvez réellement exécuter la commande iptables en root (p. ex. via termux)\n
 - cela peut ne pas fonctionner sur Android 12 et versions ultérieures\n
-- si une application VPN est en cours d\'exécution, vous devez soit cibler une application spécifique pour le décryptage, soit exclure le greffon mitm de PCAPdroid du VPN, sinon le trafic tournera en boucle
+- si une application VPN est en cours d\'exécution, vous devez soit cibler une application spécifique pour le décryptage, soit exclure le greffon mitm de Sentrixa Capture du VPN, sinon le trafic tournera en boucle
 </string>
     <string name="unlock_token_summary">Un jeton qui peut être utilisé pour débloquer les fonctionnalités payantes dans les versions de l\'application hors Google Play (p. ex. F-Droid/Github)</string>
     <string name="show_connection">Afficher la connexion</string>
@@ -465,7 +465,7 @@
     <string name="dns_servers_summary">Configurer les serveurs DNS à utiliser pendant la capture</string>
     <string name="use_system_dns">Utiliser le DNS du système</string>
     <string name="external_storage_perm_required">L\'autorisation de stockage externe est requise</string>
-    <string name="mitm_addon_autostart_workaround">La connexion au greffon mitm a échoué. Pour contourner le problème, vous pouvez essayer d\'ouvrir l\'application greffon mitm puis revenir à PCAPdroid sans la fermer. Voulez-vous l\'ouvrir maintenant ?</string>
+    <string name="mitm_addon_autostart_workaround">La connexion au greffon mitm a échoué. Pour contourner le problème, vous pouvez essayer d\'ouvrir l\'application greffon mitm puis revenir à Sentrixa Capture sans la fermer. Voulez-vous l\'ouvrir maintenant ?</string>
     <string name="license_limit_reached">Vous avez atteint la limite de licences pour ce jeton de déverrouillage. Achetez un nouveau jeton pour générer plus de licences</string>
     <string name="license_error">Erreur de génération de licence [%1$d] : %2$s</string>
     <string name="requesting_license">Demande d\'un code de licence, veuillez patienter</string>
@@ -486,7 +486,7 @@
     <string name="unsupported_pcap_datalink">Le fichier a un datalink non pris en charge</string>
     <string name="pcap_file_not_exists">Le fichier spécifié n\'existe pas</string>
     <string name="root_capture_start_failed">Échec du démarrage de la capture. Assurez-vous que l\'appareil est rooté avec Magisk</string>
-    <string name="root_capture_pcapd_start_failure">Échec du démarrage de la capture. Assurez-vous d\'accorder l\'accès root à PCAPdroid</string>
+    <string name="root_capture_pcapd_start_failure">Échec du démarrage de la capture. Assurez-vous d\'accorder l\'accès root à Sentrixa Capture</string>
     <string name="pcap_read_error">Erreur lors de la lecture du fichier de capture. Consultez le journal pour plus de détails</string>
     <string name="pcap_file_load_aborted">Chargement de la capture annulé</string>
     <string name="host_resolution_failed">"Impossible de résoudre l\'hôte %1$s</string>
@@ -497,11 +497,11 @@
     <string name="mitm_doze_notice">L\'optimisation de la batterie peut interférer avec le greffon mitm</string>
     <string name="redirected">redirigé</string>
     <string name="connection_redirected_port_map">Cette connexion a été redirigée en raison d\'une règle de redirection de port</string>
-    <string name="dnscrypt_how_to">Comment utiliser DoH / DNSCrypt avec PCAPdroid</string>
+    <string name="dnscrypt_how_to">Comment utiliser DoH / DNSCrypt avec Sentrixa Capture</string>
     <string name="never">Jamais</string>
     <string name="always">Toujours</string>
     <string name="for_connections_to_decrypt">Uniquement pour les connexions à décrypter</string>
-    <string name="decrypt_quic_notice">Le décryptage de QUIC n\'est actuellement pas pris en charge. Pour contourner le problème, arrêtez la capture et sélectionnez l\'option de blocage de QUIC dans les paramètres de PCAPdroid</string>
+    <string name="decrypt_quic_notice">Le décryptage de QUIC n\'est actuellement pas pris en charge. Pour contourner le problème, arrêtez la capture et sélectionnez l\'option de blocage de QUIC dans les paramètres de Sentrixa Capture</string>
     <string name="target_apps">Applications ciblées</string>
     <string name="target_apps_help">Sélectionnez les applications à capturer</string>
     <string name="headers">En-têtes</string>
@@ -535,10 +535,10 @@
     <string name="errno_ehostunreach">Aucune route vers l\'hôte</string>
     <string name="errno_ehostunreach_msg">Le système ne trouve pas de route vers l\'hôte de destination</string>
     <string name="dns_conn_info">Le DNS traduit un nom de domaine en adresse IP. Les données réelles sont généralement échangées lors de connexions HTTPS/TLS ultérieures</string>
-    <string name="tls_conn_info">Le trafic TLS/HTTPS est crypté. Pour inspecter ce trafic, vous devez le décrypter. Consultez le <a href="%1$s">guide d\'utilisation</a> de PCAPdroid pour plus de détails</string>
+    <string name="tls_conn_info">Le trafic TLS/HTTPS est crypté. Pour inspecter ce trafic, vous devez le décrypter. Consultez le <a href="%1$s">guide d\'utilisation</a> de Sentrixa Capture pour plus de détails</string>
     <string name="tls_decryption_unsupported_target">Le décryptage TLS nécessite Android 7 ou une version plus récente et un appareil x86_64/aarch64</string>
     <string name="filename_prefix">Préfixe du nom de fichier</string>
-    <string name="filename_prefix_description">Définir le préfixe des fichiers exportés par PCAPdroid, p. ex. les fichiers PCAP</string>
+    <string name="filename_prefix_description">Définir le préfixe des fichiers exportés par Sentrixa Capture, p. ex. les fichiers PCAP</string>
     <string name="no_requests">Aucune requête</string>
     <string name="item_not_found">Impossible de trouver l\'élément spécifié</string>
     <string name="connection_number">Connexion n°%1$d</string>
@@ -571,8 +571,8 @@
     <string name="connections_log_size_entry">%1$s (~%2$d Mo de RAM utilisés)</string>
     <string name="capture_list_files_changed">Captures modifiées sur le disque, liste mise à jour</string>
     <string name="permission_required">Autorisation requise</string>
-    <string name="local_network_notice">Depuis Android 17, les applications doivent demander une autorisation avant de se connecter aux appareils du réseau local. PCAPdroid a besoin de l\'autorisation \"Appareils à proximité\" pour pouvoir surveiller toutes les connexions réseau, y compris celles dirigées vers des appareils locaux</string>
-    <string name="local_network_permission_denied">PCAPdroid nécessite l\'autorisation \"Appareils à proximité\" pour lancer la capture. Vous devez l\'accorder manuellement depuis les paramètres des autorisations de l\'application</string>
+    <string name="local_network_notice">Depuis Android 17, les applications doivent demander une autorisation avant de se connecter aux appareils du réseau local. Sentrixa Capture a besoin de l\'autorisation \"Appareils à proximité\" pour pouvoir surveiller toutes les connexions réseau, y compris celles dirigées vers des appareils locaux</string>
+    <string name="local_network_permission_denied">Sentrixa Capture nécessite l\'autorisation \"Appareils à proximité\" pour lancer la capture. Vous devez l\'accorder manuellement depuis les paramètres des autorisations de l\'application</string>
     <string name="local_network_permission_required">L\'autorisation \"Appareils à proximité\" est nécessaire pour capturer les paquets</string>
     <string name="grant_permission_action">Accorder</string>
     <string name="open_settings">Ouvrir les paramètres</string>
@@ -592,13 +592,13 @@
     <string name="merge_action">Fusionner</string>
     <string name="replace_action">Remplacer</string>
     <string name="keep_current_action">Garder les actuelles</string>
-    <string name="mitm_addon_not_available">Le décryptage TLS nécessite le greffon mitm de PCAPdroid, qui n\'est pas disponible dans cette version</string>
+    <string name="mitm_addon_not_available">Le décryptage TLS nécessite le greffon mitm de Sentrixa Capture, qui n\'est pas disponible dans cette version</string>
     <string name="import_anyway_action">Importer quand même</string>
     <string name="and_n_more">et %1$d de plus</string>
     <string name="import_sensitive_prefs_confirm">La sauvegarde modifie certains paramètres sensibles, qui peuvent être utilisés pour rediriger le trafic de votre appareil vers un serveur malveillant :\n%1$s\n\nNe continuez que si vous avez créé cette sauvegarde vous-même. Si elle provient de quelqu\'un d\'autre, annulez l\'importation.</string>
     <string name="restart_app_action">Redémarrer l\'application</string>
     <string name="skipped_prefs_import">NOTE : les paramètres suivants n\'ont pas pu être importés, car ils sont inconnus ou invalides :\n%1$s</string>
-    <string name="always_on_vpn_stop_notice">Le VPN permanent est activé pour PCAPdroid, vous devez donc arrêter la capture depuis les paramètres Android.\n\nVoulez-vous ouvrir les paramètres VPN maintenant ?</string>
+    <string name="always_on_vpn_stop_notice">Le VPN permanent est activé pour Sentrixa Capture, vous devez donc arrêter la capture depuis les paramètres Android.\n\nVoulez-vous ouvrir les paramètres VPN maintenant ?</string>
     <string name="auto_update">Mise à jour automatique</string>
     <string name="geo_db_auto_update_summary">Télécharger automatiquement la nouvelle base de données chaque mois</string>
 </resources>
