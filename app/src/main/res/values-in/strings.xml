@@ -91,7 +91,6 @@
     <string name="first_seen">Terlihat</string>
     <string name="last_seen">Terakhir terlihat</string>
     <string name="conn_status_closed">Tertutup</string>
-    <string name="about_text">PCAPdroid adalah alat penangkapan dan pemantauan jaringan sumber terbuka yang bekerja tanpa hak akses root</string>
     <string name="get_app">Dapatkan:</string>
     <string name="error">Kesalahan</string>
     <string name="app_language">Bahasa</string>

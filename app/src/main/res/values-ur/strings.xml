@@ -76,7 +76,6 @@
     <string name="conn_status_closed">بند</string>
     <string name="copy_to_clipboard">کاپی کریں</string>
     <string name="older_connections_notice">%1$d پرانے کنکشنز نہیں دکھائے گئے</string>
-    <string name="about_text">PCAPdroid ایک اوپن سورس نیٹ ورک کیپچر اور نگرانی کا آلہ ہے جو روٹ کی مراعات کے بغیر کام کرتا ہے</string>
     <string name="get_app">حاصل کریں:</string>
     <string name="unknown_app">نامعلوم</string>
     <string name="phone_app">فون</string>

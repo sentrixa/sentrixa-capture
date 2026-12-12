@@ -75,7 +75,6 @@
     <string name="conn_status_closed">বন্ধ</string>
     <string name="copy_to_clipboard">অনুলিপি করুন</string>
     <string name="older_connections_notice">%1$d টি পুরোনো সংযোগ প্রদর্শিত হয়নি</string>
-    <string name="about_text">PCAPdroid একটি উন্মুক্ত-উৎস নেটওয়ার্ক ক্যাপচার ও পর্যবেক্ষণ সরঞ্জাম, যা রুট অনুমতি ছাড়াই কাজ করে</string>
     <string name="get_app">ডাউনলোড করুন:</string>
     <string name="unknown_app">অজানা</string>
     <string name="phone_app">ফোন</string>

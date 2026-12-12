@@ -99,15 +99,13 @@ public class Billing {
         return new Billing(ctx);
     }
 
+    // Sentrixa Capture: every feature is unlocked (no purchases, no licence keys)
     public boolean isAvailable(String sku) {
-        return isPurchased(sku);
+        return true;
     }
 
     public boolean isPurchased(String sku) {
-        if(mPeerSkus.contains(sku))
-            return true;
-
-        return hasValidLicense();
+        return true;
     }
 
     public boolean hasValidLicense() {

@@ -76,7 +76,6 @@
     <string name="conn_status_closed">Ditutup</string>
     <string name="copy_to_clipboard">Salin</string>
     <string name="older_connections_notice">%1$d sambungan lama tidak dipaparkan</string>
-    <string name="about_text">PCAPdroid ialah alat tangkapan dan pemantauan rangkaian sumber terbuka yang berfungsi tanpa keistimewaan root</string>
     <string name="get_app">Dapatkan:</string>
     <string name="unknown_app">Tidak diketahui</string>
     <string name="phone_app">Telefon</string>

@@ -77,7 +77,6 @@
     <string name="conn_status_closed">סגור</string>
     <string name="copy_to_clipboard">העתקה</string>
     <string name="older_connections_notice">%1$d חיבורים ישנים יותר אינם מוצגים</string>
-    <string name="about_text">PCAPdroid היא כלי קוד פתוח ללכידה ולניטור תעבורת רשת, שפועל ללא הרשאות root</string>
     <string name="get_app">הורדה:</string>
     <string name="unknown_app">לא ידוע</string>
     <string name="phone_app">טלפון</string>

@@ -66,7 +66,6 @@
     <string name="conn_status_closed">Terminata</string>
     <string name="copy_to_clipboard">Copia</string>
     <string name="older_connections_notice">%1$d connessioni precedenti nascoste</string>
-    <string name="about_text">PCAPdroid è un software libero per la cattura e il monitoraggio di rete che funziona senza privilegi di root</string>
     <string name="get_app">Scaricala:</string>
     <string name="unknown_app">Sconosciuta</string>
     <string name="error">Errore</string>

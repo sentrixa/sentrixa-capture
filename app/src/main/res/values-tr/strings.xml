@@ -181,7 +181,6 @@
     <string name="apps">Uygulamalar</string>
     <string name="pcap_file">PCAP dosyası</string>
     <string name="delete">Sil</string>
-    <string name="about_text">PCAPdroid, root ayrıcalıkları olmadan çalışan açık kaynaklı bir ağ yakalama ve izleme aracıdır</string>
     <string name="get_app">Edin:</string>
     <string name="error">Hata</string>
     <string name="no_activity_file_selection">Dosya seçimini yapacak uygulama bulunamadı</string>

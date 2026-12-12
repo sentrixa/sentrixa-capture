@@ -1,5 +1,5 @@
 <resources>
-    <string name="pcapdroid_app_name" translatable="false">PCAPdroid</string>
+    <string name="pcapdroid_app_name" translatable="false">Sentrixa Capture</string>
     <string name="default_collector_host" translatable="false">127.0.0.1</string>
     <string name="default_collector_port" translatable="false">1234</string>
     <string name="ip_and_port" translatable="false">%1$s:%2$d</string>
@@ -127,7 +127,7 @@
     <string name="conn_status_closed">Closed</string>
     <string name="copy_to_clipboard">Copy</string>
     <string name="older_connections_notice">%1$d older connections not shown</string>
-    <string name="about_text">PCAPdroid is an open source network capture and monitoring tool which works without root privileges</string>
+    <string name="about_text">Sentrixa Capture is Sentrixa\'s build of PCAPdroid, the open source network capture tool by Emanuele Faranda. It works without root and is used by Sentrixa Command to capture traffic on Android. Free software under the GNU GPL v3; source code at https://github.com/sentrixa/sentrixa-capture</string>
     <string name="get_app">Get it:</string>
     <string name="unknown_app">Unknown</string>
     <string name="phone_app">Phone</string>

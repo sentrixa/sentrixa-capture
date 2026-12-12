@@ -22,7 +22,6 @@
     <string name="conn_status_closed">Bağlı</string>
     <string name="copy_to_clipboard">Nüsxələ</string>
     <string name="older_connections_notice">%1$d köhnə bağlantılar göstərilmir</string>
-    <string name="about_text">PCAPdroid, root səlahiyyətləri olmadan şəbəkə prosseslərini izləmək və nəzarət etmək üçün bir alətidir</string>
     <string name="phone_app">Telefon</string>
     <string name="other_prefs">Digər</string>
     <string name="system_default">Sistem standartı</string>

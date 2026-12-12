@@ -68,7 +68,6 @@
     <string name="last_seen">آخر ظهور</string>
     <string name="copy_to_clipboard">نسخ</string>
     <string name="older_connections_notice">%1$d اتصالات قديمة غير معروضة</string>
-    <string name="about_text">PCAPdroid هي أداة التقاط ومراقبة للشبكة مفتوحة المصدر تعمل بدون امتيازات الجذر</string>
     <string name="delete_error">لا يمكن حذف الملف</string>
     <string name="socks5_auth">مصادقة SOCKS5</string>
     <string name="socks5_auth_summary">قم بالمصادقة على الوكيل عبر اسم المستخدم وكلمة المرور</string>

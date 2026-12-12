@@ -138,6 +138,12 @@ public class CaptureCtrl extends AppCompatActivity {
             }
         }
 
+        // Sentrixa Command (verified by its signing certificate) is trusted: no consent prompt
+        if(com.emanuelef.remote_capture.SentrixaTrust.isTrustedCaller(this, getCallingPackage())) {
+            processRequest(intent, action);
+            return;
+        }
+
         // Check if a control permission rule was set
         mPermissions = PCAPdroid.getInstance().getCtrlPermissions();
         AppDescriptor app = getCallingApp();

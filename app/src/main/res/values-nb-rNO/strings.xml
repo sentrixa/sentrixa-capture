@@ -58,7 +58,6 @@
     <string name="unknown_app">Ukjent</string>
     <string name="error">Feil</string>
     <string name="older_connections_notice">%1$d eldre tilkoblinger vises ikke</string>
-    <string name="about_text">PCAPdroid er et fritt verktøy for nettverksovervåkning og lagring, som fungerer uten rot-tilgang</string>
     <string name="get_app">Hent det:</string>
     <string name="conn_status_unreachable">Kan ikke nåes</string>
     <string name="donate">Doner</string>

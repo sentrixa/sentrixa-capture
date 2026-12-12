@@ -4,12 +4,12 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId "com.emanuelef.remote_capture"
+        applicationId "uk.co.sentrixa.capture"
         minSdkVersion 23
         compileSdk 37
         targetSdk 37
-        versionCode 98
-        versionName "2.0.5"
+        versionCode 1
+        versionName "1.0.0"
 
         // only include full translations
         // NOTE: keep in sync with locales_config.xml
@@ -32,6 +32,16 @@ android {
 
     signingConfigs {
         release {
+            // Sentrixa upload key: android/key.properties-style file at the repo root (never committed)
+            def kp = new Properties()
+            def kf = rootProject.file("key.properties")
+            if (kf.exists()) {
+                kf.withInputStream { kp.load(it) }
+                storeFile file(kp["keystorePath"])
+                storePassword kp["keystorePassword"]
+                keyAlias kp["keyAlias"]
+                keyPassword kp["keyPassword"]
+            }
             // NOTE: v1 is still needed, as v2 is only supported since API 24
             enableV1Signing true
             enableV2Signing true
@@ -47,8 +57,6 @@ android {
         }
         debug {
             // Use a different app ID for debug to allow its coexistence with release builds
-            applicationIdSuffix '.debug'
-            versionNameSuffix '-beta'
             pseudoLocalesEnabled = true
 
             if(project.hasProperty("doNotStrip")) {

@@ -66,7 +66,6 @@
     <string name="conn_status_closed">クローズド</string>
     <string name="copy_to_clipboard">コピー</string>
     <string name="older_connections_notice">%1$d より古い接続は表示されません</string>
-    <string name="about_text">PCAPdroid はルート権限なしで動作するオープン ソースのネットワーク キャプチャ、モニタリング ツールです</string>
     <string name="get_app">入手:</string>
     <string name="unknown_app">不明</string>
     <string name="error">エラー</string>
