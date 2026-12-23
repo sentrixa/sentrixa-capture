@@ -35,6 +35,7 @@
         tools:targetApi="tiramisu">
 
         <activity
+            android:label="Capture"
             android:name=".activities.MainActivity"
             android:theme="@style/AppTheme.SplashScreen"
             android:launchMode="singleTop"

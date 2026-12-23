@@ -49,8 +49,8 @@ import java.io.IOException;
 import java.lang.ref.WeakReference;
 
 public class MitmAddon {
-    public static final long PACKAGE_VERSION_CODE = 26;
-    public static final String PACKAGE_VERSION_NAME = "2.4";
+    public static final long PACKAGE_VERSION_CODE = 27;
+    public static final String PACKAGE_VERSION_NAME = "2.4.1";
     public static final String REPOSITORY = "https://github.com/sentrixa/sentrixa-capture-decrypt";
     private static final String TAG = "MitmAddon";
     private final Context mContext;
